@@ -111,6 +111,3 @@ Mar Athanasius College of Engineering (Autonomous), Kothamangalam
 
 Academic Year: 2026–2027
 
----
-
-*Embedded System Microproject | S5 LB | Group 21*
